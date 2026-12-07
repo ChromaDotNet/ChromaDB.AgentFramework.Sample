@@ -38,7 +38,7 @@ dotnet test
 
 GitHub Actions runs the tests on every push to `main` and on every pull request to `main`.
 
-The tests run each sample's scenario with the same configuration as the sample. Chroma runs in a container started with [ChromaDotNet.Testcontainers](https://www.nuget.org/packages/ChromaDotNet.Testcontainers). The tests need Docker, but no model. The embeddings come from word hashes, and the chat model only records what the agent sends to it.
+The tests run each sample's scenario with the same configuration as the sample. Chroma runs in a container started with [Testcontainers.Chroma](https://www.nuget.org/packages/Testcontainers.Chroma), the Chroma module of [Testcontainers for .NET](https://github.com/testcontainers/testcontainers-dotnet). The tests need Docker, but no model. The embeddings come from word hashes, and the chat model only records what the agent sends to it.
 
 What the tests check:
 
